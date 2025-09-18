@@ -1,17 +1,4 @@
 <div class="animal-fact-list">
-  <!-- <div *ngIf="loading" class="loading">Loading facts...</div>
-  <div *ngIf="error" class="error">
-    {{ error }}
-  </div>
-  <mat-list *ngIf="!loading && !error && facts.length > 0">
-    <mat-list-item *ngFor="let fact of facts">
-      <span matListItemTitle>{{ fact.fact }}</span>
-    </mat-list-item>
-  </mat-list>
-  <div *ngIf="!loading && !error && facts.length === 0" class="no-facts">
-    No facts available
-  </div> -->
-
   <div *ngIf="loading" class="loading">Loading facts...</div>
   <div *ngIf="error" class="error">
     {{ error }}
@@ -19,7 +6,6 @@
   <div *ngIf="!loading && !error && facts.length > 0">
     <li *ngFor="let fact of facts">
       {{ fact.fact }}
-      <!-- <span matListItemTitle>{{ fact.fact }}</span> -->
     </li>
   </div>
   <div *ngIf="!loading && !error && facts.length === 0" class="no-facts">
