@@ -1,4 +1,12 @@
-<mat-button-toggle-group (change)="onFactsSourceChange($event)">
-  <mat-button-toggle value="cats">Cat facts</mat-button-toggle>
-  <mat-button-toggle value="dogs">Dog facts</mat-button-toggle>
-</mat-button-toggle-group>
+<div class="container">
+  <h1>Hello, {{ title }}</h1>
+  <mat-button-toggle-group
+    (change)="onFactsSourceChange($event)"
+    [value]="selectedAnimalType === 'cat' ? 'cats' : 'dogs'"
+  >
+    <mat-button-toggle value="cats">Cat facts</mat-button-toggle>
+    <mat-button-toggle value="dogs">Dog facts</mat-button-toggle>
+  </mat-button-toggle-group>
+
+  <app-animal-fact-list [factService]="currentService"></app-animal-fact-list>
+</div>

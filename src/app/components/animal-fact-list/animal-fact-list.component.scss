@@ -1,0 +1,17 @@
+.animal-fact-list {
+  padding: 16px;
+
+  .loading, .error, .no-facts {
+    text-align: center;
+    padding: 16px;
+  }
+
+  .error {
+    color: red;
+  }
+
+  mat-list {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}

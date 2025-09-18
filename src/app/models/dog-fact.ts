@@ -3,5 +3,5 @@ export interface DogFact {
   type: string; // always "fact"
   attributes: {
     body: string; // fact itself
-  }
+  };
 }
